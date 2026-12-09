@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio dan perkenalan diri [Nama Kamu]."
+    />
+    <title>my portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Navigasi utama">
+        <a class="brand" href="#home">my portfolio</a>
+        <ul>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Hallo, saya</p>
+          <h1 id="hero-title">Navis Kien</h1>
+          <p class="lead">Mahasiswa yang sedang belajar membuat website.</p>
+          <a class="button" href="#about">Get to know me</a>
+        </div>
+        <img class="portrait" src="navis.jpeg" alt="Foto profil Navis Kien" />
+      </section>
+
+      <section
+        class="section container"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <p class="eyebrow">Sedikit tentang saya</p>
+        <h2 id="about-title">About Me</h2>
+        <p class="section-text">
+          Saya mahasiswa Teknik Informatika yang tertarik dengan teknologi dan
+          desain web. Saat ini saya belajar HTML dan CSS, serta ingin terus
+          mengembangkan kemampuan untuk membuat website yang sederhana dan mudah
+          digunakan.
+        </p>
+      </section>
+
+      <section
+        class="section section-tint"
+        id="skills"
+        aria-labelledby="skills-title"
+      >
+        <div class="container">
+          <p class="eyebrow">Yang sedang saya pelajari</p>
+          <h2 id="skills-title">Skill</h2>
+          <ul class="skill-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Desain web</li>
+            <li>Git dasar</li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="section section-tint"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="container contact-layout">
+          <div>
+            <p class="eyebrow">Mari terhubung</p>
+            <h2 id="contact-title">Contact</h2>
+            <p class="section-text">
+              Punya pertanyaan atau ingin menyapa? Kirim pesan melalui form ini.
+            </p>
+            <p>
+              Email:
+              <a href="mailto:naviskien716@gmail.com">naviskien716@gmail.com</a>
+            </p>
+          </div>
+          <form action="#" method="post">
+            <label for="name">Nama</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+            />
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button class="button" type="submit">Kirim pesan</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 [Navis Kien] · Dibuat dengan HTML dan CSS</p>
+    </footer>
+  </body>
+</html>
